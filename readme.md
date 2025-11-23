@@ -2,6 +2,9 @@
 
 A clean and responsive Whack-a-Mole game built using **Java Swing**, featuring a fully object-oriented design, thread-safe UI updates, and persistent leaderboard support.
 
+<img width="2879" height="1708" alt="image" src="https://github.com/user-attachments/assets/b1ffd482-a852-4df7-a7f5-b7f4d07b57d3" />
+
+
 ---
 
 ## 🎮 Features
